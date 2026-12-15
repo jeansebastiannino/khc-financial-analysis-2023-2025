@@ -4,7 +4,7 @@
 
 ## 1. Introduction and Scope
 
-This executive report evaluates the financial health of **The Kraft Heinz Company (NASDAQ: KHC)** across fiscal years **2023–2025**, with a diagnostic focus on **2025** performance (year-over-year change `2024 → 2025` and cumulative evolution `2023 → 2025`). The analysis relies exclusively on audited consolidated financial statements filed with the SEC (**2024 Form 10-K Annual Report** and **2025 Form 10-K Annual Report**, reported in $ millions). Its purpose is to provide an executive-level assessment that distinguishes between non-cash accounting distortions and the business's underlying cash generation.
+This executive report evaluates the financial health of **The Kraft Heinz Company (NASDAQ: KHC)** across fiscal years **2023–2025**, with a diagnostic focus on **2025** performance (year-over-year change `2024 → 2025` and cumulative evolution `2023 → 2025`). The analysis relies exclusively on audited consolidated financial statements filed with the SEC ([**2024 Form 10-K Annual Report**](data/KHC_SEC_10K_2024.xls?raw=true) and [**2025 Form 10-K Annual Report**](data/KHC_SEC_10K_2025.xls?raw=true), reported in $ millions). Its purpose is to provide an executive-level assessment that distinguishes between non-cash accounting distortions and the business's underlying cash generation.
 
 [📥 **Download the Power BI Executive Dashboard**](KHC_Financial_Analysis_2023_2025.pbix?raw=true)
 
