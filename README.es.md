@@ -4,7 +4,7 @@
 
 ## 1. Introducción y Alcance
 
-Este informe ejecutivo evalúa la salud financiera de **The Kraft Heinz Company (NASDAQ: KHC)** durante los ejercicios fiscales **2023–2025**, con foco diagnóstico en el desempeño de **2025** (variación interanual `2024 → 2025` y evolución acumulada `2023 → 2025`). El análisis se apoya exclusivamente en los estados financieros consolidados auditados presentados ante la SEC (**Annual Report Form 10-K 2024** y **Annual Report Form 10-K 2025**, expresados en millones de dólares). Su propósito es ofrecer una lectura directiva que distinga entre las distorsiones contables sin salida de efectivo y la generación real de caja del negocio.
+Este informe ejecutivo evalúa la salud financiera de **The Kraft Heinz Company (NASDAQ: KHC)** durante los ejercicios fiscales **2023–2025**, con foco diagnóstico en el desempeño de **2025** (variación interanual `2024 → 2025` y evolución acumulada `2023 → 2025`). El análisis se apoya exclusivamente en los estados financieros consolidados auditados presentados ante la SEC ([**Annual Report Form 10-K 2024**](data/KHC_SEC_10K_2024.xls?raw=true) y [**Annual Report Form 10-K 2025**](data/KHC_SEC_10K_2025.xls?raw=true), expresados en millones de dólares). Su propósito es ofrecer una lectura directiva que distinga entre las distorsiones contables sin salida de efectivo y la generación real de caja del negocio.
 
 [📥 **Descargar el Dashboard Ejecutivo en Power BI**](KHC_Financial_Analysis_2023_2025.pbix?raw=true)
 
