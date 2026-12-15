@@ -146,7 +146,7 @@ To provide full traceability for the executive diagnosis, the final two tabs of 
 
 ## 6. Methodology and Data Sources
 
-- **Audited sources (SEC Form 10-K):** Direct extraction from The Kraft Heinz Company's official **SEC Form 10-K (2024 and 2025)** consolidated annual filings, maintaining 100% US GAAP accounting integrity as the baseline.
+- **Audited sources (SEC Form 10-K):** Direct extraction from The Kraft Heinz Company's official **SEC Form 10-K** consolidated annual filings ([2024](data/KHC_SEC_10K_2024.xls?raw=true) and [2025](data/KHC_SEC_10K_2025.xls?raw=true)), maintaining 100% US GAAP accounting integrity as the baseline.
 - **Data preparation and modeling (Power Query ETL):** Standardization, cleaning, and cross-year account harmonization in **Power Query**, consolidating all three financial statements into a structured analytical model that ensures exact reconciliation without manual overrides.
 - **Financial calculations and dynamic view (DAX & Ex-Impairment layer):** Implementation of the 24 financial ratios and year-over-year variances in **DAX**, applying interannual balance sheet averages for flow-to-stock metrics and isolating an interactive layer (`GAAP` vs. `Ex-Impairment`) to evaluate *pre-tax* operating profitability and solvency without altering official figures.
 - **Executive dashboard design (Power BI):** Interactive **Power BI** reporting built for executive decision-making, combining KPI synthesis, 2023–2025 comparative visuals, and direct access to audited supporting financial statements.
