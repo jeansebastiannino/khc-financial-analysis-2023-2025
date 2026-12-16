@@ -131,7 +131,7 @@ Al aislar ese ajuste contable y contrastarlo contra el flujo de efectivo, el dia
 
 ## 5. Respaldo Contable Auditado (Power BI)
 
-Como soporte integral del diagnóstico ejecutivo, las dos últimas pestañas del reporte interactivo conservan intactos los estados contables consolidados y la matriz completa de los 24 ratios históricos **100% GAAP** (sin afectación por el selector `Ex-Impairment`).
+Como soporte integral del diagnóstico ejecutivo, las dos últimas pestañas del reporte interactivo conservan intactos los estados contables consolidados y la matriz completa de los 24 ratios históricos GAAP (sin afectación por el selector `Ex-Impairment`).
 
 1. **Core Financials** — Respaldo contable auditado 2023–2025 en millones de dólares (`Income Statement`, `Balance Sheet`, `Cash Flow` y métricas derivadas/promedios).
 
@@ -145,7 +145,7 @@ Como soporte integral del diagnóstico ejecutivo, las dos últimas pestañas del
 
 ## 6. Metodología y Fuentes de Datos
 
-- **Fuentes auditadas (SEC Form 10-K):** Extracción directa de los reportes anuales consolidados **SEC Form 10-K** ([2024](data/KHC_SEC_10K_2024.xls?raw=true) y [2025](data/KHC_SEC_10K_2025.xls?raw=true)) de The Kraft Heinz Company, preservando integridad contable 100% US GAAP como línea base.
+- **Fuentes auditadas (SEC Form 10-K):** Extracción directa de los reportes anuales consolidados **SEC Form 10-K** ([2024](data/KHC_SEC_10K_2024.xls?raw=true) y [2025](data/KHC_SEC_10K_2025.xls?raw=true)) de The Kraft Heinz Company, preservando la integridad contable bajo US GAAP como línea base.
 - **Preparación y modelado de datos (ETL en Power Query):** Estandarización, limpieza y homologación de cuentas entre ejercicios fiscales mediante **Power Query**, consolidando los tres estados financieros en un modelo analítico estructurado que garantiza cuadratura exacta sin manipulación manual.
 - **Cálculo financiero y vista dinámica (DAX y capa Ex-Impairment):** Implementación de los 24 indicadores financieros y variaciones interanuales mediante **DAX**, aplicando promedios interanuales de balance en ratios de flujo sobre stock y aislando una capa interactiva (`GAAP` vs. `Ex-Impairment`) para evaluar la rentabilidad operativa y la solvencia *pre-tax* sin alterar las cifras oficiales.
 - **Diseño del tablero ejecutivo (Power BI):** Diseño del dashboard interactivo en **Power BI** orientado a la toma de decisiones directivas, combinando síntesis de KPIs, lectura comparativa 2023–2025 y acceso directo a los estados financieros auditados de respaldo.
