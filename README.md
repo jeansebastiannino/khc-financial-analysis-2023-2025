@@ -15,7 +15,6 @@ This executive report evaluates the financial health of **The Kraft Heinz Compan
 - **Strategic Recommendations:** Priority actions derived from the financial signals identified in 2025.
 - **Audited Financial Backup (Power BI):** Visual reference to the 2 tabs housing the consolidated financial statements and the full matrix of 24 historical GAAP ratios.
 - **Methodology and Data Sources:** Overview of official sources, data preparation, financial modeling, and analytical criteria.
-- **Disclaimer:** Informational scope and limitation of liability.
 
 ---
 
