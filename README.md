@@ -131,7 +131,7 @@ Isolating that accounting adjustment against actual cash flows reveals a busines
 
 ## 5. Audited Financial Backup (Power BI)
 
-To provide full traceability for the executive diagnosis, the final two tabs of the interactive report preserve the consolidated financial statements and the complete 24-ratio historical matrix on a **100% GAAP** basis (unaffected by the `Ex-Impairment` selector).
+As comprehensive backing for the executive diagnosis, the final two tabs of the interactive report preserve the consolidated financial statements and the full matrix of 24 historical GAAP ratios intact (unaffected by the `Ex-Impairment` selector).
 
 1. **Core Financials** — Audited 2023–2025 financial statements in $ millions (`Income Statement`, `Balance Sheet`, `Cash Flow`, and derived metrics/averages).
 
@@ -145,7 +145,7 @@ To provide full traceability for the executive diagnosis, the final two tabs of 
 
 ## 6. Methodology and Data Sources
 
-- **Audited sources (SEC Form 10-K):** Direct extraction from The Kraft Heinz Company's official **SEC Form 10-K** consolidated annual filings ([2024](data/KHC_SEC_10K_2024.xls?raw=true) and [2025](data/KHC_SEC_10K_2025.xls?raw=true)), maintaining 100% US GAAP accounting integrity as the baseline.
+- **Audited sources (SEC Form 10-K):** Direct extraction from The Kraft Heinz Company's official **SEC Form 10-K** consolidated annual filings ([2024](data/KHC_SEC_10K_2024.xls?raw=true) and [2025](data/KHC_SEC_10K_2025.xls?raw=true)), maintaining US GAAP accounting integrity as the baseline.
 - **Data preparation and modeling (Power Query ETL):** Standardization, cleaning, and cross-year account harmonization in **Power Query**, consolidating all three financial statements into a structured analytical model that ensures exact reconciliation without manual overrides.
 - **Financial calculations and dynamic view (DAX & Ex-Impairment layer):** Implementation of the 24 financial ratios and year-over-year variances in **DAX**, applying interannual balance sheet averages for flow-to-stock metrics and isolating an interactive layer (`GAAP` vs. `Ex-Impairment`) to evaluate *pre-tax* operating profitability and solvency without altering official figures.
 - **Executive dashboard design (Power BI):** Interactive **Power BI** reporting built for executive decision-making, combining KPI synthesis, 2023–2025 comparative visuals, and direct access to audited supporting financial statements.
