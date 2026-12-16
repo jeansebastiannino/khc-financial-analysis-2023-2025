@@ -154,4 +154,4 @@ Como soporte integral del diagnóstico ejecutivo, las dos últimas pestañas del
 
 ### Disclaimer
 
-Este diagnóstico tiene fines estrictamente educativos y de demostración para portafolio. No constituye asesoría financiera ni recomendación de inversión sobre The Kraft Heinz Company (KHC). Todas las métricas y conclusiones se basan exclusivamente en información histórica pública proveniente de los informes oficiales SEC Form 10-K (2023–2025). El autor no asume responsabilidad alguna por el uso de este material ni por las decisiones tomadas a partir de su contenido.
+Este diagnóstico tiene fines estrictamente informativos y de demostración para portafolio. No constituye asesoría financiera ni recomendación de inversión sobre The Kraft Heinz Company (KHC). Todas las métricas y conclusiones se basan exclusivamente en información histórica pública proveniente de los informes oficiales SEC Form 10-K (2023–2025). El autor no asume responsabilidad alguna por el uso de este material ni por las decisiones tomadas a partir de su contenido.
