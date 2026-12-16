@@ -154,4 +154,4 @@ To provide full traceability for the executive diagnosis, the final two tabs of 
 
 ### Disclaimer
 
-This financial diagnosis is strictly for educational and portfolio demonstration purposes. It does not constitute financial advice or an investment recommendation regarding The Kraft Heinz Company (KHC). All metrics and conclusions are based exclusively on publicly available historical data from official SEC Form 10-K filings (2023–2025). The author assumes no responsibility for any use of this material or decisions made based on its content.
+This financial diagnosis is strictly for informational and portfolio demonstration purposes. It does not constitute financial advice or an investment recommendation regarding The Kraft Heinz Company (KHC). All metrics and conclusions are based exclusively on publicly available historical data from official SEC Form 10-K filings (2023–2025). The author assumes no responsibility for any use of this material or decisions made based on its content.
