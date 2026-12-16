@@ -15,7 +15,6 @@ Este informe ejecutivo evalúa la salud financiera de **The Kraft Heinz Company 
 - **Recomendaciones Estratégicas:** Prioridades clave para la toma de decisiones a partir de las señales detectadas en 2025.
 - **Respaldo Contable Auditado (Power BI):** Acceso visual a las 2 pestañas de estados financieros consolidados y la matriz completa de 24 ratios históricos GAAP.
 - **Metodología y Fuentes de Datos:** Síntesis de fuentes, preparación de datos, modelado financiero y criterios analíticos empleados.
-- **Disclaimer:** Alcance informativo y limitación de responsabilidad.
 
 ---
 
