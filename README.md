@@ -10,7 +10,7 @@ This executive report evaluates the financial health of **The Kraft Heinz Compan
 
 **Report contents:**
 
-- **Financial Performance Analysis:** Integrated diagnosis of 24 audited financial ratios aligned 1-to-1 with the dashboard's 4 executive views (Profitability & Cash Generation, Liquidity & Operational Efficiency, Capital Returns & Impairments, and Solvency & Capital Structure), including the `GAAP` vs. `Ex-Impairment` lens and cash-based solvency cross-checks.
+- **Financial Performance Analysis:** Integrated diagnosis of 24 audited financial ratios, aligned 1-to-1 with the dashboard's 4 executive views (Profitability & Cash Generation, Liquidity & Operational Efficiency, Capital Returns & Impairments, and Solvency & Capital Structure), including the `GAAP` vs. `Ex-Impairment` lens and cash-based solvency cross-checks.
 - **Key Takeaways:** Comprehensive assessment of Kraft Heinz's financial health at year-end 2025.
 - **Strategic Recommendations:** Priority actions derived from the financial signals identified in 2025.
 - **Audited Financial Backup (Power BI):** Visual reference to the 2 tabs housing the consolidated financial statements and the full matrix of 24 historical GAAP ratios.
