@@ -10,7 +10,7 @@ Este informe ejecutivo evalúa la salud financiera de **The Kraft Heinz Company 
 
 **Contenido del informe:**
 
-- **Análisis de Desempeño Financiero:** Diagnóstico integrado de los 24 ratios financieros auditados alineado 1 a 1 con las 4 vistas ejecutivas del dashboard (Rentabilidad y Generación de Caja, Liquidez y Eficiencia Operativa, Retornos sobre el Capital y Deterioros, y Solvencia y Estructura de Capital), incluyendo la lectura `GAAP` vs. `Ex-Impairment` y los cruces reales de efectivo.
+- **Análisis de Desempeño Financiero:** Diagnóstico integrado de 24 ratios financieros auditados, alineado 1 a 1 con las 4 vistas ejecutivas del dashboard (Rentabilidad y Generación de Caja, Liquidez y Eficiencia Operativa, Retornos sobre el Capital y Deterioros, y Solvencia y Estructura de Capital), incluyendo la lectura `GAAP` vs. `Ex-Impairment` y los cruces reales de efectivo.
 - **Conclusiones Clave:** Diagnóstico integral de la salud financiera de Kraft Heinz al cierre de 2025.
 - **Recomendaciones Estratégicas:** Prioridades clave para la toma de decisiones a partir de las señales detectadas en 2025.
 - **Respaldo Contable Auditado (Power BI):** Acceso visual a las 2 pestañas de estados financieros consolidados y la matriz completa de 24 ratios históricos GAAP.
