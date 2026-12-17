@@ -116,8 +116,9 @@ At year-end 2025, Kraft Heinz's GAAP financial statements show a net loss of **-
 Isolating that accounting charge and cross-checking it against cash flows reveals a business with **solid cash fundamentals, yet facing top-line and debt-maturity pressures**:
 
 - **Operational and cash resilience:** Gross margin held at **33.31%** (`-1.38 pp` YoY), **Operating Cash Flow (OCF)** grew to **$4,462M** (`+6.64%` YoY), and **Free Cash Flow (FCF)** reached **$3,661M** (`+15.85%` YoY).
-- **Actual net deleveraging:** Net debt decreased **-5.35%** to **$17,544M**, strengthening cash-based solvency ratios (`Net Debt / OCF` fell from **4.43x** to **3.93x**, and `Net Debt / FCF` fell from **5.87x** to **4.79x**).
-- **Priority watchpoints:** Top-line contraction (`Net Sales` **-3.50%** YoY, declining consecutively since 2023), lower productivity on physical assets (`Fixed Asset Turnover` **-4.80%**), and the **+191.74%** jump in short-term debt maturities (`$1,908M`) demand commercial discipline and proactive treasury management.
+- **Net deleveraging and credit solvency:** Net debt decreased **-5.35%** to **$17,544M**, strengthening cash-based solvency ratios (**Net Debt-to-OCF** improved from **4.43x** to **3.93x**, `-0.50x`, and **Net Debt-to-FCF** from **5.87x** to **4.79x**, `-1.07x`). On an `Ex-Impairment` basis, the underlying credit profile remains stable albeit with mild year-over-year pressure (**Net Debt-to-EBITDA** moved from **2.94x** to **3.13x** and **Interest Coverage** from **5.87x** to **4.90x**, `-0.97x`).
+- **Priority watchpoints:** Top-line contraction (`Net Sales` **-3.50%** YoY, declining consecutively since 2023), lower productivity on physical assets (`Fixed Asset Turnover` **-0.17x** / **-4.80%**), and the **+191.74%** jump in short-term debt maturities (`$1,908M`) demand commercial discipline and proactive treasury management.
+```[cite: 2, 3]
 
 ---
 
