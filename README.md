@@ -97,7 +97,7 @@ The diagnosis covers **27 audited financial ratios under US GAAP** organized int
 *Metrics analyzed (5 ratios): `Net Debt-to-EBITDA`, `Interest Coverage`, `Net Debt-to-OCF`, `Net Debt-to-FCF`, and `OCF Interest Coverage`.*
 
 - **`GAAP` vs. `Ex-Impairment` lens and `N/M` criterion:** Switching the selector to `Ex-Impairment` without altering official GAAP figures stabilizes the underlying credit profile:
-  - **Net Debt-to-EBITDA (2025):** shifts from **-4.74x (`N/M`)** (`GAAP`) to **3.13x** (`Ex-Impairment`, vs. **2.94x** in 2024).
+  - **Net Debt-to-EBITDA (2025):** shifts from **-4.74x (`N/M`)** (`GAAP`) to **3.13x** (`Ex-Impairment`, `+0.19x` vs. **2.94x** in 2024).
   - **Interest Coverage (2025):** shifts from **-4.93x** (`GAAP`) to **4.90x** (`Ex-Impairment`, `-0.97x` vs. **5.87x** in 2024).
 
   A healthier credit profile requires a lower `Net Debt-to-EBITDA` provided **`EBITDA > 0`** and stronger interest coverage; when GAAP `EBITDA` turns negative (**-$3,701M** in 2025), the resulting multiple (**-4.74x**) loses economic meaning and is classified as **`N/M` (*Not Meaningful*)**.
@@ -116,7 +116,7 @@ At year-end 2025, Kraft Heinz's GAAP financial statements show a net loss of **-
 Isolating that accounting charge and cross-checking it against cash flows reveals a business with **solid cash fundamentals, yet facing top-line and debt-maturity pressures**:
 
 - **Operational and cash resilience:** Gross margin held at **33.31%** (`-1.38 pp` YoY), **Operating Cash Flow (OCF)** grew to **$4,462M** (`+6.64%` YoY), and **Free Cash Flow (FCF)** reached **$3,661M** (`+15.85%` YoY).
-- **Net deleveraging and credit solvency:** Net debt decreased **-5.35%** to **$17,544M**, strengthening cash-based solvency ratios (**Net Debt-to-OCF** improved from **4.43x** to **3.93x**, `-0.50x`, and **Net Debt-to-FCF** from **5.87x** to **4.79x**, `-1.07x`). On an `Ex-Impairment` basis, the underlying credit profile remains stable albeit with mild year-over-year pressure (**Net Debt-to-EBITDA** moved from **2.94x** to **3.13x** and **Interest Coverage** from **5.87x** to **4.90x**, `-0.97x`).
+- **Net deleveraging and credit solvency:** Net debt decreased **-5.35%** to **$17,544M**, strengthening cash-based solvency ratios (**Net Debt-to-OCF** improved from **4.43x** to **3.93x**, `-0.50x`, and **Net Debt-to-FCF** from **5.87x** to **4.79x**, `-1.07x`). On an `Ex-Impairment` basis, the underlying credit profile remains stable albeit with mild year-over-year pressure (**Net Debt-to-EBITDA** moved from **2.94x** to **3.13x**, `+0.19x`, and **Interest Coverage** from **5.87x** to **4.90x**, `-0.97x`).
 - **Priority watchpoints:** Top-line contraction (`Net Sales` **-3.50%** YoY, declining consecutively since 2023), lower productivity on physical assets (`Fixed Asset Turnover` **-0.17x** / **-4.80%**), and the **+191.74%** jump in short-term debt maturities (`$1,908M`) demand commercial discipline and proactive treasury management.
 
 ---
