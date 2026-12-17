@@ -116,8 +116,8 @@ Al cierre del ejercicio 2025, los estados contables GAAP de Kraft Heinz exhiben 
 Al aislar ese ajuste contable y contrastarlo contra el flujo de efectivo, el diagnóstico muestra un negocio con **fundamentos de caja sólidos, pero bajo presión comercial y de calendario financiero**:
 
 - **Resiliencia operativa y de caja:** El margen bruto se sostuvo en **33.31%** (`-1.38 pp` YoY), el **Operating Cash Flow (OCF)** creció a **$4,462M** (`+6.64%` YoY) y el **Free Cash Flow (FCF)** alcanzó **$3,661M** (`+15.85%` YoY).
-- **Desapalancamiento neto real:** La deuda neta disminuyó **-5.35%** hasta **$17,544M**, mejorando los múltiplos de solvencia sobre efectivo (`Net Debt / OCF` bajó de **4.43x** a **3.93x** y `Net Debt / FCF` de **5.87x** a **4.79x**).
-- **Alertas prioritarias:** La contracción de ventas (`Net Sales` **-3.50%** YoY, en descenso consecutivo desde 2023), la menor productividad sobre activos físicos (`Fixed Asset Turnover` **-4.80%**) y el salto de **+191.74%** en los vencimientos de deuda de corto plazo (`$1,908M`) exigen disciplina comercial y una gestión financiera precisa.
+- **Desapalancamiento neto y solvencia crediticia:** La deuda neta disminuyó **-5.35%** hasta **$17,544M**, mejorando los múltiplos de solvencia sobre efectivo (**Net Debt-to-OCF** bajó de **4.43x** a **3.93x**, `-0.50x`, y **Net Debt-to-FCF** de **5.87x** a **4.79x**, `-1.07x`). En base `Ex-Impairment`, el perfil crediticio subyacente se mantiene estable aunque con leve presión interanual (**Net Debt-to-EBITDA** pasó de **2.94x** a **3.13x** e **Interest Coverage** de **5.87x** a **4.90x**, `-0.97x`).
+- **Alertas prioritarias:** La contracción de ventas (`Net Sales` **-3.50%** YoY, en descenso consecutivo desde 2023), la menor productividad sobre activos físicos (`Fixed Asset Turnover` **-0.17x** / **-4.80%**) y el salto de **+191.74%** en los vencimientos de deuda de corto plazo (`$1,908M`) exigen disciplina comercial y una gestión financiera precisa.
 
 ---
 
