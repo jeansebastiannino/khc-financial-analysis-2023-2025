@@ -10,17 +10,17 @@ This executive report evaluates the financial health of **The Kraft Heinz Compan
 
 **Report contents:**
 
-- **Financial Performance Analysis:** Integrated diagnosis of 24 audited financial ratios, aligned 1-to-1 with the dashboard's 4 executive views (Profitability and Cash Generation, Liquidity and Operational Efficiency, Capital Returns and Impairments, and Solvency and Capital Structure), including the `GAAP` vs. `Ex-Impairment` lens and solvency validation based on actual cash flows.
+- **Financial Performance Analysis:** Integrated diagnosis of 27 audited financial ratios, aligned 1-to-1 with the dashboard's 4 executive views (Profitability and Cash Generation, Liquidity and Operational Efficiency, Capital Returns and Impairments, and Solvency and Capital Structure), including the `GAAP` vs. `Ex-Impairment` lens and solvency validation based on actual cash flows.
 - **Key Takeaways:** Comprehensive assessment of Kraft Heinz's financial health at year-end 2025.
 - **Strategic Recommendations:** Priority actions for decision-making derived from the financial signals identified in 2025.
-- **Audited Financial Backup (Power BI):** Visual access to the 2 tabs housing the consolidated financial statements and the full matrix of 24 historical GAAP ratios.
+- **Audited Financial Backup (Power BI):** Visual access to the 2 tabs housing the consolidated financial statements and the full matrix of 27 historical GAAP ratios.
 - **Methodology and Data Sources:** Overview of sources, data preparation, financial modeling, and analytical criteria.
 
 ---
 
 ## 2. Financial Performance Analysis (2023–2025)
 
-The diagnosis covers **24 audited financial ratios under US GAAP** organized into four thematic views aligned with the executive dashboard, evaluating year-over-year performance (`2024 → 2025`) across the `2023–2025` historical series. Indicators linking annual flows to balance sheet stocks use interannual balance sheet averages to ensure temporal consistency (`2024–2025` series).
+The diagnosis covers **27 audited financial ratios under US GAAP** organized into four thematic views aligned with the executive dashboard, evaluating year-over-year performance (`2024 → 2025`) across the `2023–2025` historical series. Indicators linking annual flows to balance sheet stocks use interannual balance sheet averages to ensure temporal consistency (`2024–2025` series).
 
 ### 2.1 Profitability and Cash Generation
 
@@ -94,7 +94,7 @@ The diagnosis covers **24 audited financial ratios under US GAAP** organized int
 
 #### Credit Multiples (GAAP vs. Ex-Impairment) and Cash-Based Solvency
 
-*Metrics analyzed (2 ratios + 3 cash-flow cross-checks): `Net Debt-to-EBITDA`, `Interest Coverage`, `Net Debt / OCF`, `Net Debt / FCF`, and `OCF / Interest Expense`.*
+*Metrics analyzed (5 ratios): `Net Debt-to-EBITDA`, `Interest Coverage`, `Net Debt-to-OCF`, `Net Debt-to-FCF`, and `OCF Interest Coverage`.*
 
 - **`GAAP` vs. `Ex-Impairment` lens and `N/M` criterion:** Switching the selector to `Ex-Impairment` without altering official GAAP figures stabilizes the underlying credit profile:
   - **Net Debt-to-EBITDA (2025):** shifts from **-4.74x (`N/M`)** (`GAAP`) to **3.13x** (`Ex-Impairment`, vs. **2.94x** in 2024).
@@ -103,9 +103,9 @@ The diagnosis covers **24 audited financial ratios under US GAAP** organized int
   A healthier credit profile requires a lower `Net Debt-to-EBITDA` provided **`EBITDA > 0`** and stronger interest coverage; when GAAP `EBITDA` turns negative (**-$3,701M** in 2025), the resulting multiple (**-4.74x**) loses economic meaning and is classified as **`N/M` (*Not Meaningful*)**.
 
 - **Solvency validation based on actual cash flows:** With financing costs contained (`Interest Expense` of **$947M**, `+3.84%`, while actual cash interest paid fell to **$903M**), every cash-based solvency metric improved materially in 2025:
-  - **Net Debt / OCF:** improved from **4.43x** to **3.93x**.
-  - **Net Debt / FCF:** improved from **5.87x** to **4.79x**.
-  - **OCF / Interest Expense:** improved from **4.59x** to **4.71x**.
+  - **Net Debt-to-OCF:** improved from **4.43x** to **3.93x** (`-0.50x`).
+  - **Net Debt-to-FCF:** improved from **5.87x** to **4.79x** (`-1.07x`).
+  - **OCF Interest Coverage:** improved from **4.59x** to **4.71x** (`+0.12x`).
 
 ---
 
@@ -131,13 +131,13 @@ Isolating that accounting charge and cross-checking it against cash flows reveal
 
 ## 5. Audited Financial Backup (Power BI)
 
-As comprehensive backing for the executive diagnosis, the final two tabs of the interactive report preserve the consolidated financial statements and the full matrix of 24 historical GAAP ratios intact (unaffected by the `Ex-Impairment` selector).
+As comprehensive backing for the executive diagnosis, the final two tabs of the interactive report preserve the consolidated financial statements and the full matrix of 27 historical GAAP ratios intact (unaffected by the `Ex-Impairment` selector).
 
 1. **Core Financials** — Audited 2023–2025 financial statements in $ millions (`Income Statement`, `Balance Sheet`, `Cash Flow`, and derived stock/average metrics).
 
    ![Core Financials](images/05_core_financials.png)
 
-2. **Financial Ratios** — Full matrix of 24 historical GAAP financial ratios grouped across the four diagnostic categories.
+2. **Financial Ratios** — Full matrix of 27 historical GAAP financial ratios grouped across the four diagnostic categories.
 
    ![Financial Ratios](images/06_financial_ratios.png)
 
@@ -147,7 +147,7 @@ As comprehensive backing for the executive diagnosis, the final two tabs of the 
 
 - **Audited sources (SEC Form 10-K):** Direct extraction from The Kraft Heinz Company's official **SEC Form 10-K** consolidated annual filings ([2024](data/KHC_SEC_10K_2024.xls?raw=true) and [2025](data/KHC_SEC_10K_2025.xls?raw=true)), maintaining US GAAP accounting integrity as the baseline.
 - **Data preparation and modeling (Power Query ETL):** Standardization, cleansing, and account harmonization across fiscal years using **Power Query**, consolidating all three financial statements into a structured analytical model that ensures exact reconciliation without manually modifying the source files.
-- **Financial calculations and dynamic view (DAX & Ex-Impairment layer):** Implementation of the 24 financial ratios and year-over-year variations in **DAX**, applying interannual balance sheet averages to flow-over-stock ratios and isolating an interactive layer (`GAAP` vs. `Ex-Impairment`) to evaluate *pre-tax* operating profitability and solvency without altering official figures.
+- **Financial calculations and dynamic view (DAX & Ex-Impairment layer):** Implementation of the 27 financial ratios and year-over-year variations in **DAX**, applying interannual balance sheet averages to flow-over-stock ratios and isolating an interactive layer (`GAAP` vs. `Ex-Impairment`) to evaluate *pre-tax* operating profitability and solvency without altering official figures.
 - **Executive dashboard design (Power BI):** Interactive **Power BI** report tailored for executive decision-making, combining KPI summaries (year-over-year `2024 → 2025` change), `2023–2025` historical views, and direct access to the audited financial backup tables.
 
 ---
