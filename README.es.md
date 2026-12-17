@@ -10,17 +10,17 @@ Este informe ejecutivo evalúa la salud financiera de **The Kraft Heinz Company 
 
 **Contenido del informe:**
 
-- **Análisis de Desempeño Financiero:** Diagnóstico integrado de 24 ratios financieros auditados, alineado 1 a 1 con las 4 vistas ejecutivas del dashboard (Rentabilidad y Generación de Caja, Liquidez y Eficiencia Operativa, Retornos sobre el Capital y Deterioros, y Solvencia y Estructura de Capital), incluyendo la lectura `GAAP` vs. `Ex-Impairment` y la validación de solvencia sobre flujos de efectivo reales.
+- **Análisis de Desempeño Financiero:** Diagnóstico integrado de 27 ratios financieros auditados, alineado 1 a 1 con las 4 vistas ejecutivas del dashboard (Rentabilidad y Generación de Caja, Liquidez y Eficiencia Operativa, Retornos sobre el Capital y Deterioros, y Solvencia y Estructura de Capital), incluyendo la lectura `GAAP` vs. `Ex-Impairment` y la validación de solvencia sobre flujos de efectivo reales.
 - **Conclusiones Clave:** Diagnóstico integral de la salud financiera de Kraft Heinz al cierre de 2025.
 - **Recomendaciones Estratégicas:** Prioridades clave para la toma de decisiones a partir de las señales detectadas en 2025.
-- **Respaldo Contable Auditado (Power BI):** Acceso visual a las 2 pestañas de estados financieros consolidados y la matriz completa de 24 ratios históricos GAAP.
+- **Respaldo Contable Auditado (Power BI):** Acceso visual a las 2 pestañas de estados financieros consolidados y la matriz completa de 27 ratios históricos GAAP.
 - **Metodología y Fuentes de Datos:** Síntesis de fuentes, preparación de datos, modelado financiero y criterios analíticos empleados.
 
 ---
 
 ## 2. Análisis de Desempeño Financiero (2023–2025)
 
-El diagnóstico cubre **24 ratios financieros auditados bajo US GAAP** distribuidos en cuatro vistas temáticas alineadas al dashboard ejecutivo, evaluando la variación interanual `2024 → 2025` sobre la serie histórica `2023–2025`. Los indicadores que relacionan flujos anuales con saldos de balance utilizan promedios interanuales del balance para asegurar consistencia temporal (serie `2024–2025`).
+El diagnóstico cubre **27 ratios financieros auditados bajo US GAAP** distribuidos en cuatro vistas temáticas alineadas al dashboard ejecutivo, evaluando la variación interanual `2024 → 2025` sobre la serie histórica `2023–2025`. Los indicadores que relacionan flujos anuales con saldos de balance utilizan promedios interanuales del balance para asegurar consistencia temporal (serie `2024–2025`).
 
 ### 2.1 Rentabilidad y Generación de Caja
 
@@ -94,7 +94,7 @@ El diagnóstico cubre **24 ratios financieros auditados bajo US GAAP** distribui
 
 #### Múltiplos Crediticios (GAAP vs. Ex-Impairment) y Solvencia en Caja
 
-*Indicadores analizados (2 ratios + 3 cruces de caja): `Net Debt-to-EBITDA`, `Interest Coverage`, `Net Debt / OCF`, `Net Debt / FCF` y `OCF / Interest Expense`.*
+*Indicadores analizados (5 ratios): `Net Debt-to-EBITDA`, `Interest Coverage`, `Net Debt-to-OCF`, `Net Debt-to-FCF` y `OCF Interest Coverage`.*
 
 - **Lectura `GAAP` vs. `Ex-Impairment` y criterio `N/M`:** Al alternar el selector hacia `Ex-Impairment` sin modificar las cifras oficiales GAAP, el perfil crediticio subyacente se estabiliza:
   - **Net Debt-to-EBITDA (2025):** pasa de **-4.74x (`N/M`)** (`GAAP`) a **3.13x** (`Ex-Impairment`, frente a **2.94x** en 2024).
@@ -103,9 +103,9 @@ El diagnóstico cubre **24 ratios financieros auditados bajo US GAAP** distribui
   Un perfil crediticio más saludable implica un menor `Net Debt-to-EBITDA` siempre que **`EBITDA > 0`** y una mayor cobertura de intereses; cuando el `EBITDA` GAAP se vuelve negativo (**-$3,701M** en 2025), el múltiplo resultante (**-4.74x**) pierde significado económico y se clasifica como **`N/M` (*Not Meaningful*)**.
 
 - **Validación de solvencia mediante flujos de efectivo reales:** Con un gasto financiero contenido (`Interest Expense` de **$947M**, `+3.84%`, mientras los intereses efectivamente pagados en caja bajaron a **$903M**), todos los indicadores de solvencia medidos en efectivo real mostraron una mejora tangible en 2025:
-  - **Net Debt / OCF:** bajó de **4.43x** a **3.93x**.
-  - **Net Debt / FCF:** bajó de **5.87x** a **4.79x**.
-  - **OCF / Interest Expense:** subió de **4.59x** a **4.71x**.
+  - **Net Debt-to-OCF:** bajó de **4.43x** a **3.93x** (`-0.50x`).
+  - **Net Debt-to-FCF:** bajó de **5.87x** a **4.79x** (`-1.07x`).
+  - **OCF Interest Coverage:** subió de **4.59x** a **4.71x** (`+0.12x`).
 
 ---
 
@@ -131,13 +131,13 @@ Al aislar ese ajuste contable y contrastarlo contra el flujo de efectivo, el dia
 
 ## 5. Respaldo Contable Auditado (Power BI)
 
-Como soporte integral del diagnóstico ejecutivo, las dos últimas pestañas del reporte interactivo conservan intactos los estados contables consolidados y la matriz completa de los 24 ratios históricos GAAP (sin afectación por el selector `Ex-Impairment`).
+Como soporte integral del diagnóstico ejecutivo, las dos últimas pestañas del reporte interactivo conservan intactos los estados contables consolidados y la matriz completa de los 27 ratios históricos GAAP (sin afectación por el selector `Ex-Impairment`).
 
 1. **Core Financials** — Respaldo contable auditado 2023–2025 en millones de dólares (`Income Statement`, `Balance Sheet`, `Cash Flow` y métricas derivadas/promedios).
 
    ![Core Financials](images/05_core_financials.png)
 
-2. **Financial Ratios** — Matriz completa de los 24 ratios financieros históricos GAAP agrupados en las cuatro categorías del diagnóstico.
+2. **Financial Ratios** — Matriz completa de los 27 ratios financieros históricos GAAP agrupados en las cuatro categorías del diagnóstico.
 
    ![Financial Ratios](images/06_financial_ratios.png)
 
@@ -147,7 +147,7 @@ Como soporte integral del diagnóstico ejecutivo, las dos últimas pestañas del
 
 - **Fuentes auditadas (SEC Form 10-K):** Extracción directa de los reportes anuales consolidados **SEC Form 10-K** ([2024](data/KHC_SEC_10K_2024.xls?raw=true) y [2025](data/KHC_SEC_10K_2025.xls?raw=true)) de The Kraft Heinz Company, preservando la integridad contable bajo US GAAP como línea base.
 - **Preparación y modelado de datos (ETL en Power Query):** Estandarización, limpieza y homologación de cuentas entre ejercicios fiscales mediante **Power Query**, consolidando los tres estados financieros en un modelo analítico estructurado que garantiza cuadratura exacta sin manipulación manual de los archivos fuente.
-- **Cálculo financiero y vista dinámica (DAX y capa Ex-Impairment):** Implementación de los 24 indicadores financieros y variaciones interanuales mediante **DAX**, aplicando promedios interanuales de balance en ratios de flujo sobre stock y aislando una capa interactiva (`GAAP` vs. `Ex-Impairment`) para evaluar la rentabilidad operativa y la solvencia *pre-tax* sin alterar las cifras oficiales.
+- **Cálculo financiero y vista dinámica (DAX y capa Ex-Impairment):** Implementación de los 27 indicadores financieros y variaciones interanuales mediante **DAX**, aplicando promedios interanuales de balance en ratios de flujo sobre stock y aislando una capa interactiva (`GAAP` vs. `Ex-Impairment`) para evaluar la rentabilidad operativa y la solvencia *pre-tax* sin alterar las cifras oficiales.
 - **Diseño del tablero ejecutivo (Power BI):** Diseño del dashboard interactivo en **Power BI** orientado a la toma de decisiones directivas, combinando síntesis de KPIs (variación interanual `2024 → 2025`), lectura histórica `2023–2025` y acceso directo a los estados financieros auditados de respaldo.
 
 ---
