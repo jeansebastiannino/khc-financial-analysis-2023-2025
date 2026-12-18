@@ -133,13 +133,17 @@ Al aislar ese ajuste contable y contrastarlo contra el flujo de efectivo, el dia
 
 Como soporte integral del diagnóstico ejecutivo, las dos últimas pestañas del reporte interactivo conservan intactos los estados contables consolidados y la matriz completa de los 27 ratios históricos GAAP (sin afectación por el selector `Ex-Impairment`).
 
-1. **Core Financials** — Respaldo contable auditado 2023–2025 en millones de dólares (`Income Statement`, `Balance Sheet`, `Cash Flow` y métricas derivadas/promedios).
+### Core Financials
 
-   ![Core Financials](images/05_core_financials.png)
+Respaldo contable auditado 2023–2025 en millones de dólares (`Income Statement`, `Balance Sheet`, `Cash Flow` y métricas derivadas/promedios).
 
-2. **Financial Ratios** — Matriz completa de los 27 ratios financieros históricos GAAP agrupados en las cuatro categorías del diagnóstico.
+![Core Financials](images/05_core_financials.png)
 
-   ![Financial Ratios](images/06_financial_ratios.png)
+### Financial Ratios
+
+Matriz completa de los 27 ratios financieros históricos GAAP agrupados en las cuatro categorías del diagnóstico.
+
+![Financial Ratios](images/06_financial_ratios.png)
 
 ---
 
