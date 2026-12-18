@@ -133,13 +133,17 @@ Isolating that accounting charge and cross-checking it against cash flows reveal
 
 As comprehensive backing for the executive diagnosis, the final two tabs of the interactive report preserve the consolidated financial statements and the full matrix of 27 historical GAAP ratios intact (unaffected by the `Ex-Impairment` selector).
 
-1. **Core Financials** — Audited 2023–2025 financial statements in $ millions (`Income Statement`, `Balance Sheet`, `Cash Flow`, and derived stock/average metrics).
+### Core Financials
 
-   ![Core Financials](images/05_core_financials.png)
+Audited 2023–2025 financial statements in $ millions (`Income Statement`, `Balance Sheet`, `Cash Flow`, and derived stock/average metrics).
 
-2. **Financial Ratios** — Full matrix of 27 historical GAAP financial ratios grouped across the four diagnostic categories.
+![Core Financials](images/05_core_financials.png)
 
-   ![Financial Ratios](images/06_financial_ratios.png)
+### Financial Ratios
+
+Full matrix of 27 historical GAAP financial ratios grouped across the four diagnostic categories.
+
+![Financial Ratios](images/06_financial_ratios.png)
 
 ---
 
