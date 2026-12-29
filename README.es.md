@@ -20,7 +20,7 @@ Este informe ejecutivo evalúa la salud financiera de **The Kraft Heinz Company 
 
 ## 2. Análisis de Desempeño Financiero (2023–2025)
 
-El diagnóstico cubre **27 ratios financieros auditados bajo US GAAP** distribuidos en cuatro vistas temáticas alineadas al dashboard ejecutivo, evaluando la variación interanual `2024 → 2025` sobre la serie histórica `2023–2025`. Los indicadores que relacionan flujos anuales con saldos de balance utilizan promedios interanuales del balance para asegurar consistencia temporal (serie `2024–2025`).
+El diagnóstico cubre **27 ratios financieros auditados bajo US GAAP** distribuidos en cuatro vistas temáticas alineadas al dashboard ejecutivo, evaluando la variación interanual `2024 → 2025` sobre la serie histórica `2023–2025`. Los indicadores que relacionan flujos anuales con saldos de balance utilizan promedios interanuales del balance para asegurar consistencia temporal (serie `2024–2025`). Las cifras de soporte que explican las variaciones de cada bloque y no figuran explícitamente en sus visuales ejecutivos son auditables en las pestañas de respaldo (`Core Financials` y `Financial Ratios`, Sección 5), así como a nivel de cuenta atómica en el modelo de Power BI (`.pbix`) y en los reportes `SEC 10-K` fuente.
 
 ### 2.1 Rentabilidad y Generación de Caja
 
