@@ -20,7 +20,7 @@ This executive report evaluates the financial health of **The Kraft Heinz Compan
 
 ## 2. Financial Performance Analysis (2023–2025)
 
-The diagnosis covers **27 audited financial ratios under US GAAP** organized into four thematic views aligned with the executive dashboard, evaluating year-over-year performance (`2024 → 2025`) across the `2023–2025` historical series. Indicators linking annual flows to balance sheet stocks use interannual balance sheet averages to ensure temporal consistency (`2024–2025` series).
+The diagnosis covers **27 audited financial ratios under US GAAP** organized into four thematic views aligned with the executive dashboard, evaluating year-over-year performance (`2024 → 2025`) across the `2023–2025` historical series. Indicators linking annual flows to balance sheet stocks use interannual balance sheet averages to ensure temporal consistency (`2024–2025` series). Supporting figures explaining each section's variances that are not explicitly plotted in its executive visuals can be audited in the financial backup tabs (`Core Financials` and `Financial Ratios`, Section 5), as well as at the atomic account level within the Power BI model (`.pbix`) and the source `SEC 10-K` filings.
 
 ### 2.1 Profitability and Cash Generation
 
