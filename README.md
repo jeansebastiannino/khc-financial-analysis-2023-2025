@@ -72,7 +72,7 @@ The diagnosis covers **27 audited financial ratios under US GAAP** organized int
 *Metrics analyzed (3 ratios): `ROA`, `ROIC`, and `ROE`.*
 
 - **Shift into negative territory in 2025:** All three GAAP capital returns turned negative—**ROA** at **-6.88%** (`-9.95 pp` vs. `3.07%` in 2024), **ROIC** at **-7.98%** (`-13.22 pp` vs. `5.25%`, measured using direct accounting NOPAT), and **ROE** at **-12.84%** (`-18.39 pp` vs. `5.55%`)—as a direct result of the impairment-driven accounting loss.
-- **Exclusion criteria for *post-tax* adjustments:** These metrics are not mechanically normalized under `Ex-Impairment` mode due to the tax complexity of deductibility between `Goodwill` and intangible assets, as well as the upward distortion that would result from dividing adjusted earnings by an already written-down book equity and invested capital base.
+- **Exclusion criteria for *post-tax* adjustments:** These metrics are not mechanically normalized under `Ex-Impairment` mode due to the tax complexity of deductibility between goodwill and intangible assets, as well as the upward distortion that would result from dividing adjusted earnings by an already written-down book equity and invested capital base.
 
 #### Balance Sheet Erosion from Non-Cash Impairments
 
