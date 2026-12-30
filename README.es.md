@@ -72,7 +72,7 @@ El diagnóstico cubre **27 ratios financieros auditados bajo US GAAP** distribui
 *Indicadores analizados (3 ratios): `ROA`, `ROIC` y `ROE`.*
 
 - **Quiebre a terreno negativo en 2025:** Los tres retornos sobre capital pasaron a signo negativo bajo GAAP — **ROA** en **-6.88%** (`-9.95 pp` vs. `3.07%` en 2024), **ROIC** en **-7.98%** (`-13.22 pp` vs. `5.25%`, medido con NOPAT contable directo) y **ROE** en **-12.84%** (`-18.39 pp` vs. `5.55%`) — como consecuencia directa de la pérdida contable generada por los deterioros.
-- **Criterio de exclusión de ajustes *post-tax*:** Estos indicadores no se normalizan mecánicamente en modo `Ex-Impairment` debido a la complejidad fiscal de la deducibilidad entre goodwill e intangibles y al sesgo alcista que introduciría medir utilidades recompuestas sobre un patrimonio y un capital invertido ya reducidos en libros.
+- **Criterio de exclusión de ajustes *post-tax*:** Estos indicadores no se normalizan mecánicamente en modo `Ex-Impairment` debido a la complejidad fiscal de la deducibilidad entre goodwill e intangibles al ajustar utilidades y a que recomponer la base de balance (activos, patrimonio y capital invertido) exigiría revertir deterioros históricos acumulados, generando cifras hipotéticas sin trazabilidad directa con el 10-K.
 
 #### Erosión del Balance por Deterioros No Monetarios
 
