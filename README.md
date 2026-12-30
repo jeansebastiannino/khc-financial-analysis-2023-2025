@@ -71,8 +71,9 @@ The diagnosis covers **27 audited financial ratios under US GAAP** organized int
 
 *Metrics analyzed (3 ratios): `ROA`, `ROIC`, and `ROE`.*
 
-- **Shift into negative territory in 2025:** All three GAAP capital returns turned negative—**ROA** at **-6.88%** (`-9.95 pp` vs. `3.07%` in 2024), **ROIC** at **-7.98%** (`-13.22 pp` vs. `5.25%`, measured using direct accounting NOPAT), and **ROE** at **-12.84%** (`-18.39 pp` vs. `5.55%`)—as a direct result of the impairment-driven accounting loss.
+- **Shift into negative territory in 2025:** All three capital returns turned negative under GAAP — **ROA** at **-6.88%** (`-9.95 pp` vs. `3.07%` in 2024), **ROIC** at **-7.98%** (`-13.22 pp` vs. `5.25%`), and **ROE** at **-12.84%** (`-18.39 pp` vs. `5.55%`) — as a direct result of the accounting loss driven by impairments.
 - **Post-tax adjustment exclusion criterion:** These indicators are not mechanically normalized under `Ex-Impairment` mode due to the tax deductibility complexity between goodwill and intangibles when adjusting earnings, and because rebuilding the balance sheet base (assets, equity, and invested capital) would require reversing cumulative historical impairments, generating hypothetical figures without direct traceability to the 10-K.
+- **Direct accounting `NOPAT` criterion for `ROIC`:** Calculated directly (`EBIT - Income Tax Expense`) to preserve 10-K traceability, avoiding distortions from both the effective tax rate (2024 deferred tax benefit and negative 2025 `EBIT`) and a statutory rate (an external assumption creating a fictitious tax benefit on non-deductible goodwill impairments). Despite including non-operating tax effects (such as the interest tax shield), it ensures greater historical accounting consistency.
 
 #### Balance Sheet Erosion from Non-Cash Impairments
 
