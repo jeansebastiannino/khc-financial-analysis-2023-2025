@@ -76,7 +76,7 @@ El diagnóstico cubre **27 ratios financieros auditados bajo US GAAP** distribui
 
 #### Erosión del Balance por Deterioros No Monetarios
 
-- **Contracción de activos totales y patrimonio neto:** El salto de los cargos por deterioro en 2025 (**$9,306M**, `+153.64%` YoY frente a **$3,669M** en 2024, tras **$662M** en 2023) redujo **Total Assets** en **-7.36%** (de **$88,287M** a **$81,786M**) y contrajo **Total Equity** en **-$7,542M** (**-15.29%**, hasta **$41,777M**), explicada por menores utilidades retenidas (`-$6,800M`), dividendos (`Additional paid-in capital` `-$848M`) y recompras (`Treasury stock` `-$418M`), amplificando la caída porcentual de `ROE` y `ROIC`.
+- **Contracción de activos totales y patrimonio neto:** El salto de los cargos por deterioro en 2025 (**$9,306M**, `+153.64%` YoY frente a **$3,669M** en 2024, tras **$662M** en 2023) redujo **Total Assets** en **-7.36%** (de **$88,287M** a **$81,786M**) y contrajo **Total Equity** en **-15.29%** (de **$49,319M** a **$41,777M**). Esta contracción patrimonial (**-$7,542M**) se explicó por menores utilidades retenidas (`-$6,800M`), dividendos (`Additional paid-in capital` `-$848M`) y recompras (`Treasury stock` `-$418M`), amplificando la caída porcentual de `ROE` y `ROIC`.
 
 ---
 
