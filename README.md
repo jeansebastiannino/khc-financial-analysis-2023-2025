@@ -76,7 +76,7 @@ The diagnosis covers **27 audited financial ratios under US GAAP** organized int
 
 #### Balance Sheet Erosion from Non-Cash Impairments
 
-- **Contraction in total assets and shareholders' equity:** The 2025 surge in impairment charges (**$9,306M**, `+153.64%` YoY vs. **$3,669M** in 2024, following **$662M** in 2023) reduced **Total Assets** by **-7.36%** (from **$88,287M** to **$81,786M**) and contracted **Total Equity** by **-$7,542M** (**-15.29%**, to **$41,777M**), driven by lower retained earnings (`-$6,800M`), dividends (`Additional paid-in capital` `-$848M`), and share repurchases (`Treasury stock` `-$418M`), amplifying the percentage drops in `ROE` and `ROIC`.
+- **Total assets and equity contraction:** The surge in impairment charges in 2025 (**$9,306M**, `+153.64%` YoY vs. **$3,669M** in 2024, following **$662M** in 2023) reduced **Total Assets** by **-7.36%** (from **$88,287M** to **$81,786M**) and contracted **Total Equity** by **-15.29%** (from **$49,319M** to **$41,777M**). This equity contraction (**-$7,542M**) was driven by lower retained earnings (`-$6,800M`), dividends (`Additional paid-in capital` `-$848M`), and share repurchases (`Treasury stock` `-$418M`), amplifying the percentage drop in `ROE` and `ROIC`.
 
 ---
 
